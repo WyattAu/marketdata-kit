@@ -1,0 +1,14 @@
+# marketdata-kit
+
+> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+
+## Crates
+
+- [marketdata-kit](https://docs.rs/marketdata-kit): v?, 
+
+## Docs
+
+- [marketdata-kit site](https://marketdata-kit.wyattau.com/)
+- [Source](https://github.com/WyattAu/marketdata-kit)
+- [Wyatt's Notes hub](https://wyattsnotes.wyattau.com/)
+- [Estate tools](https://tools.wyattau.com/)
