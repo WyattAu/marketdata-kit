@@ -1,10 +1,10 @@
 # marketdata-kit
 
-> . Part of the WyattAu estate: https://wyattsnotes.wyattau.com
+> Market-data adapters for the argus intelligence platform. Part of the WyattAu estate: https://wyattsnotes.wyattau.com
 
 ## Crates
 
-- [marketdata-kit](https://docs.rs/marketdata-kit): v?, 
+- [marketdata-kit](https://docs.rs/marketdata-kit): v0.1.0, Market-data adapters for the argus intelligence platform
 
 ## Docs
 
